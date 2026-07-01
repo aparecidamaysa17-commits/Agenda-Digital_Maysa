@@ -1,0 +1,422 @@
+/* Remove margens e espaçamentos padrões do navegador */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Todas as telas ficam escondidas inicialmente */
+.tela{
+    display:none;
+}
+
+/* Tela que está ativa aparece */
+.ativa{
+    display:block;
+}
+
+/* Corpo da página */
+body{
+
+    /* Fonte padrão */
+    font-family:Arial, Helvetica, sans-serif;
+
+    /* Fundo claro estilo dashboard */
+    background-color:#f2f4f8;
+
+    /* Cor padrão do texto */
+    color:#222;
+
+    /* Altura mínima da tela */
+    min-height:100vh;
+}
+
+/* Dashboard */
+.dashboard{
+
+    /* Menu e conteúdo lado a lado */
+    display:flex;
+
+    min-height:100vh;
+}
+
+/* ==========================
+MENU LATERAL
+========================== */
+
+aside{
+
+    width:250px;
+
+    background-color:#1f2937;
+
+    padding:30px 20px;
+}
+
+/* Título do menu */
+aside h2{
+
+    color:white;
+
+    margin-bottom:30px;
+}
+
+/* Menu vertical */
+aside nav{
+
+    display:flex;
+
+    flex-direction:column;
+}
+
+/* Links do menu */
+aside nav a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+    padding:12px 0;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+/* Hover do menu */
+aside nav a:hover{
+
+    color:#1fa19b;
+}
+
+/* ==========================
+ÁREA DE CONTEÚDO
+========================== */
+
+.conteudo{
+
+    flex:1;
+
+    padding:40px;
+}
+
+/* Título principal */
+.conteudo h1{
+
+    color:#1fa19b;
+
+    margin-bottom:20px;
+}
+
+/* ==========================
+TELA INICIAL
+========================== */
+
+.inicio-card{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:40px;
+}
+
+.texto-inicio{
+
+    flex:1;
+}
+
+.texto-inicio h2{
+
+    margin-bottom:20px;
+
+    color:#555;
+}
+
+.texto-inicio p{
+
+    margin-bottom:20px;
+
+    line-height:1.6;
+}
+
+.texto-inicio ul{
+
+    margin-bottom:25px;
+}
+
+.texto-inicio li{
+
+    list-style:none;
+
+    background:none;
+
+    padding:8px 0;
+
+    margin:0;
+
+    cursor:default;
+}
+
+.texto-inicio a{
+
+    display:inline-block;
+
+    margin-top:20px;
+
+    text-decoration:none;
+
+    color:white;
+
+    background:#1fa19b;
+
+    padding:12px 20px;
+
+    border-radius:8px;
+
+    transition:.3s;
+}
+
+.texto-inicio a:hover{
+
+    background:#167d79;
+}
+
+/* Imagem */
+
+.imagem-inicio{
+
+    flex:1;
+
+    text-align:center;
+}
+
+.imagem-inicio img{
+
+    width:100%;
+
+    max-width:450px;
+}
+
+/* ==========================
+FORMULÁRIO
+========================== */
+
+input{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-bottom:15px;
+
+    border-radius:8px;
+
+    border:1px solid #ccc;
+
+    font-size:16px;
+}
+
+/* ==========================
+BOTÃO
+========================== */
+
+button{
+
+    padding:12px 20px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background-color:#1fa19b;
+
+    color:white;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+button:hover{
+
+    background-color:#167d79;
+}
+
+/* ==========================
+CONTADOR
+========================== */
+
+#contador{
+
+    margin-top:20px;
+
+    font-weight:bold;
+
+    color:#1fa19b;
+}
+
+/* ==========================
+LISTA DE TAREFAS
+========================== */
+
+#listaTarefas{
+
+    margin-top:20px;
+}
+
+#listaTarefas li{
+
+    list-style:none;
+
+    padding:12px;
+
+    margin-top:10px;
+
+    background:#e5e7eb;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+#listaTarefas li:hover{
+
+    background:#d1d5db;
+}
+
+/* ==========================
+CONFIGURAÇÃO
+========================== */
+
+label{
+
+    display:block;
+
+    margin-bottom:10px;
+
+    font-weight:bold;
+}
+
+select{
+
+    width:250px;
+
+    padding:10px;
+
+    border-radius:8px;
+
+    border:1px solid #ccc;
+
+    font-size:16px;
+}
+
+/* ==========================
+RODAPÉ
+========================== */
+
+footer{
+
+    position:fixed;
+
+    bottom:10px;
+
+    right:20px;
+
+    color:#666;
+
+    font-size:14px;
+}
+
+/* ==========================
+TEMA ESCURO
+========================== */
+
+body.escuro{
+
+    background-color:#111827;
+
+    color:white;
+}
+
+/* Menu */
+
+body.escuro aside{
+
+    background-color:#0f172a;
+}
+
+/* Títulos */
+
+body.escuro .conteudo h1{
+
+    color:#22c5bb;
+}
+
+body.escuro .texto-inicio h2{
+
+    color:#ddd;
+}
+
+body.escuro .texto-inicio p{
+
+    color:#ddd;
+}
+
+/* Campos */
+
+body.escuro input{
+
+    background-color:#374151;
+
+    color:white;
+
+    border:1px solid #555;
+}
+
+body.escuro select{
+
+    background-color:#374151;
+
+    color:white;
+
+    border:1px solid #555;
+}
+
+/* Lista */
+
+body.escuro #listaTarefas li{
+
+    background-color:#374151;
+
+    color:white;
+}
+
+body.escuro #listaTarefas li:hover{
+
+    background-color:#4b5563;
+}
+
+/* Link da tela inicial */
+
+body.escuro .texto-inicio a{
+
+    background:#22c5bb;
+
+    color:white;
+}
+
+/* Rodapé */
+
+body.escuro footer{
+
+    color:#d1d5db;
+}
